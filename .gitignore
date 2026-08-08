@@ -211,9 +211,11 @@ __marimo__/
 
 .DS_Store
 
-
+# Codex
+*.codex
 
 # Internal playlist planning notes
 tutorials/agent-prototype-to-production/internal/
 tutorials/ai-agent-prototype-to-production/internal
 resources
+tutorials/ai-concepts
